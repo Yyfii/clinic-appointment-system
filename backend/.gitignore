@@ -1,0 +1,7 @@
+# Ignore esses arquivos
+# o .env, o pycache, os arquivos do virtual env e do banco de dados
+.env
+__pycache__/
+*.pyc
+myApp-clinic/
+db.sqlite3

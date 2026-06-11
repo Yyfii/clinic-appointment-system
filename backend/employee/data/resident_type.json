@@ -1,0 +1,17 @@
+{
+    "R": "Rua",
+    "AV": "Avenida",
+    "AL": "Alameda",
+    "TV": "Travessa",
+    "VL": "Vila",
+    "VLA": "Viela",
+    "JD": "Jardim",
+    "BC": "Beco",
+    "RLA": "Ruela",
+    "RES": "Residencial",
+    "CON": "Condomínio",
+    "CH": "Chácara",
+    "SIT": "Sítio",
+    "FAZ": "Fazenda",
+    "LOT": "Loteamento"
+}
